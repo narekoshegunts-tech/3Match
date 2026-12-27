@@ -1,0 +1,13 @@
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\bin\Release\net10.0\Engine.deps.json
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\bin\Release\net10.0\Engine.dll
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\bin\Release\net10.0\Engine.pdb
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.AssemblyInfo.cs
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.sourcelink.json
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.dll
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\refint\Engine.dll
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\Engine.pdb
+C:\Users\user\Desktop\Create with Code\TestTaskForestGame\TestTask\TestTask\Engine\obj\Release\net10.0\ref\Engine.dll
